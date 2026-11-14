@@ -1,0 +1,44 @@
+## Fragen
+
+**Muss der Rechner eingeschaltet sein?**
+Ja. Gesichert wird nur, wenn der Rechner läuft und das Programm im Infobereich neben der Uhr aktiv ist. Eine verpasste Sicherung wird nachgeholt, sobald das Programm wieder läuft.
+
+**Kann ich weiterarbeiten, während gesichert wird?**
+Ja. Die Sicherung läuft im Hintergrund. Über **Abbrechen** können Sie eine laufende Sicherung anhalten; die nächste Sicherung holt den Rest nach.
+
+**Wie viele ältere Stände gibt es?**
+Jede Sicherung ist ein eigener Stand. Das Programm löscht keine älteren Stände.
+
+**Kann Imagepixel meine Daten lesen?**
+Nein. Die Daten werden auf Ihrem Rechner mit Ihrem Passwort verschlüsselt. Imagepixel hat dieses Passwort nicht, siehe [Ihr Verschlüsselungs-Passwort](Ihr-Verschlüsselungs-Passwort).
+
+**Was passiert bei „Speicher wechseln“?**
+Das Programm vergisst den bisherigen Speicher und zeigt wieder den Startbildschirm. Ihr Backup wird dabei nicht gelöscht. Sie können sich später mit denselben Angaben und Ihrem Passwort wieder verbinden.
+
+**Kann ich mehrere Rechner sichern?**
+Ja. Jeder Rechner braucht eigene Zugangsdaten von Imagepixel.
+
+**Wo finde ich die Lizenz und die enthaltenen Bestandteile?**
+Im Programm unter **Info**. Imagepixel Backup ist quelloffen; es baut auf dem Backup-Programm restic auf.
+
+## Meldungen des Programms
+
+| Meldung | Was sie bedeutet | Was Sie tun können |
+|---|---|---|
+| Das Verschlüsselungs-Passwort passt nicht zu diesem Backup. | Das eingegebene Passwort ist nicht das, mit dem das Backup angelegt wurde. | Prüfen Sie die Eingabe mit **Passwort anzeigen**. Achten Sie auf Groß- und Kleinschreibung. |
+| An diesem Ort wurde kein Backup gefunden. | Am angegebenen Ort liegt kein Backup. | Prüfen Sie Zugangsdaten oder Ordner. Möchten Sie neu beginnen, wählen Sie **Daten sichern**. |
+| An diesem Ort liegt noch kein Backup. Bitte wiederholen Sie das Passwort … | Es wird ein neues Backup angelegt. | Geben Sie das Passwort ein zweites Mal ein. |
+| Der Zugangsschlüssel oder der geheime Schlüssel stimmt nicht. | Die Zugangsdaten zum Speicher sind falsch. | Fügen Sie den Einrichtungscode erneut ein oder prüfen Sie die drei Angaben. |
+| Der Zugriff wurde verweigert. | Die Zugangsdaten gehören nicht zu diesem Bucket. | Prüfen Sie Bucket-Name und Zugangsschlüssel. |
+| Der Speicher ist nicht erreichbar. | Es besteht keine Verbindung zum Sicherungsspeicher. | Prüfen Sie Ihre Internetverbindung. Die nächste Sicherung läuft von selbst. |
+| Der Ordner wurde nicht gefunden. | Der Ordner oder die Festplatte ist nicht erreichbar. | Schließen Sie die USB-Festplatte an. |
+| … liegen ineinander. | Das Backup soll in einem Ordner liegen, der selbst gesichert wird. | Wählen Sie für das Backup oder für den gesicherten Ordner einen anderen Ort. |
+| Das Backup wird gerade von einem anderen Vorgang benutzt. | Ein anderer Vorgang arbeitet gerade mit dem Backup. | Versuchen Sie es in einigen Minuten noch einmal. |
+| Zum Öffnen als Laufwerk fehlt die Komponente WinFsp. | WinFsp ist nicht installiert. | Installieren Sie Imagepixel Backup erneut. |
+| … Dateien nicht lesbar | Einige Dateien waren beim Sichern gesperrt. | Schließen Sie das Programm, das die Dateien geöffnet hat. Sie werden bei der nächsten Sicherung erfasst. |
+
+Das Programm spricht Sie derzeit mit „du“ an; die Meldungen lauten dort entsprechend.
+
+## Hilfe
+
+Kommen Sie nicht weiter, wenden Sie sich an Imagepixel: <https://www.imagepixel.de>

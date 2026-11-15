@@ -1,5 +1,7 @@
 Viele nutzen OneDrive, Google Drive oder iCloud Drive, haben dafür aber kein Backup. Ein Cloud-Speicher schützt nicht vor versehentlichem Löschen oder Überschreiben: Was Sie dort löschen, ist nach kurzer Zeit überall gelöscht. Imagepixel Backup sichert diese Ordner wie jeden anderen.
 
+Diese Seite gilt für Windows und den Mac. Unter Linux gibt es OneDrive, Google Drive und iCloud Drive nicht; das Programm bietet sie dort nicht an.
+
 ## So fügen Sie einen Cloud-Speicher hinzu
 
 Das Programm erkennt, welche Cloud-Speicher auf Ihrem Rechner eingerichtet sind, und bietet sie als Schaltfläche an:
@@ -20,6 +22,8 @@ Damit Ihre Festplatte dabei nicht vollläuft, geht das Programm so vor:
 3. Dateien, die Sie mit **Immer auf diesem Gerät behalten** markiert haben, bleiben auf der Festplatte. Dateien, die vorher schon auf dem Rechner lagen, bleiben ebenfalls dort.
 
 Google Drive verwaltet seinen Zwischenspeicher selbst. Dort ist nichts freizugeben.
+
+**Auf dem Mac** gibt das Programm die Dateien nicht wieder frei: Was zum Sichern heruntergeladen wurde, bleibt danach auf dem Mac. Achten Sie dort darauf, dass genug Speicherplatz frei ist.
 
 ## Gut zu wissen
 

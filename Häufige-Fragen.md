@@ -1,7 +1,10 @@
 ## Fragen
 
+**Gibt es das Programm auch für Mac und Linux?**
+Ja. Für den Mac gibt es eine Beta, siehe [Installation auf dem Mac](Installation-auf-dem-Mac), für Ubuntu und CachyOS ein Paket, siehe [Installation unter Linux](Installation-unter-Linux).
+
 **Muss der Rechner eingeschaltet sein?**
-Ja. Gesichert wird nur, wenn der Rechner läuft und das Programm im Infobereich neben der Uhr aktiv ist. Eine verpasste Sicherung wird nachgeholt, sobald das Programm wieder läuft.
+Ja. Gesichert wird nur, wenn der Rechner läuft und das Programm im Infobereich neben der Uhr aktiv ist, auf dem Mac in der Menüleiste. Eine verpasste Sicherung wird nachgeholt, sobald das Programm wieder läuft.
 
 **Kann ich weiterarbeiten, während gesichert wird?**
 Ja. Die Sicherung läuft im Hintergrund. Über **Abbrechen** können Sie eine laufende Sicherung anhalten; die nächste Sicherung holt den Rest nach.
@@ -34,7 +37,10 @@ Im Programm unter **Info**. Imagepixel Backup ist quelloffen; es baut auf dem Ba
 | Der Ordner wurde nicht gefunden. | Der Ordner oder die Festplatte ist nicht erreichbar. | Schließen Sie die USB-Festplatte an. |
 | … liegen ineinander. | Das Backup soll in einem Ordner liegen, der selbst gesichert wird. | Wählen Sie für das Backup oder für den gesicherten Ordner einen anderen Ort. |
 | Das Backup wird gerade von einem anderen Vorgang benutzt. | Ein anderer Vorgang arbeitet gerade mit dem Backup. | Versuchen Sie es in einigen Minuten noch einmal. |
-| Zum Öffnen als Laufwerk fehlt die Komponente WinFsp. | WinFsp ist nicht installiert. | Installieren Sie Imagepixel Backup erneut. |
+| Zum Öffnen als Laufwerk fehlt die Komponente WinFsp. | Windows: WinFsp ist nicht installiert. | Installieren Sie Imagepixel Backup erneut. |
+| Zum Öffnen als Laufwerk fehlt die Komponente FUSE (Paket „fuse3“). | Linux: FUSE ist nicht installiert. | Installieren Sie Imagepixel Backup erneut, siehe [Installation unter Linux](Installation-unter-Linux). |
+| Der Schlüsselbund dieses Rechners ist nicht erreichbar … | Linux: Das Programm kann Zugangsdaten und Passwort nicht sicher ablegen. | Melden Sie sich an einer Arbeitsumgebung mit Schlüsselbund an, zum Beispiel GNOME oder KDE Plasma, und entsperren Sie ihn. |
+| Bitte ziehe Imagepixel Backup zuerst in den Ordner „Programme“ … | Mac: Das Programm wurde direkt aus der heruntergeladenen Datei geöffnet. | Ziehen Sie es in den Ordner „Programme“ und öffnen Sie es von dort, siehe [Installation auf dem Mac](Installation-auf-dem-Mac). |
 | … Dateien nicht lesbar | Einige Dateien waren beim Sichern gesperrt. | Schließen Sie das Programm, das die Dateien geöffnet hat. Sie werden bei der nächsten Sicherung erfasst. |
 
 Das Programm spricht Sie derzeit mit „du“ an; die Meldungen lauten dort entsprechend.

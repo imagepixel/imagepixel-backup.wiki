@@ -28,16 +28,18 @@ Wählen Sie am besten einen leeren Zielordner. Liegen dort schon Dateien mit gle
 
 ## Einzelne Dateien herauskopieren
 
-Brauchen Sie nur einzelne Dateien, öffnen Sie das Backup als Laufwerk:
+Brauchen Sie nur einzelne Dateien, öffnen Sie das Backup unter Windows und Linux als Laufwerk:
 
 1. Klicken Sie auf **Als Laufwerk öffnen**, in der Liste der Stände oder in der Übersicht.
-2. Der Explorer öffnet ein neues Laufwerk. Jeder Ordner darin ist ein gesicherter Stand, benannt nach Datum und Uhrzeit, zum Beispiel `2026-11-14_17-42-28`.
+2. Der Explorer öffnet ein neues Laufwerk, unter Linux öffnet der Dateimanager einen Ordner. Jeder Ordner darin ist ein gesicherter Stand, benannt nach Datum und Uhrzeit, zum Beispiel `2026-11-14_17-42-28`. Unter Linux führt zusätzlich `latest` zum neuesten Stand.
 3. Öffnen Sie den gewünschten Stand und kopieren Sie die Dateien an einen Ort Ihrer Wahl.
 4. Klicken Sie in der Übersicht auf **Trennen**, wenn Sie fertig sind.
 
 Das Laufwerk ist schreibgeschützt. Sie können darin nichts ändern, umbenennen oder löschen, Ihr Backup bleibt also unverändert. Beim ersten Öffnen einer Datei wird sie aus dem Speicher geladen; das kann bei großen Dateien einen Moment dauern.
 
 Das Laufwerk verschwindet von selbst, wenn Sie das Programm beenden.
+
+Auf dem Mac gibt es das Laufwerk nicht. Stellen Sie dort den Ordner in einen leeren Zielordner wieder her und nehmen Sie die gewünschten Dateien von dort.
 
 ## Danach wieder sichern
 

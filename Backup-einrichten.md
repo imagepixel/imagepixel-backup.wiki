@@ -6,7 +6,9 @@ Wählen Sie auf dem Startbildschirm **Daten sichern**. Das Programm führt Sie i
 
 Klicken Sie auf **Ordner auswählen** und wählen Sie einen Ordner, zum Beispiel Ihre Dokumente. Sie können mehrere Ordner nacheinander hinzufügen.
 
-Ist auf Ihrem Rechner OneDrive, Google Drive oder iCloud Drive eingerichtet, bietet das Programm diese Speicher als Schaltfläche an. Mehr dazu unter [Cloud-Speicher sichern](Cloud-Speicher-sichern).
+Ist auf Ihrem Rechner OneDrive, Google Drive oder iCloud Drive eingerichtet, bietet das Programm diese Speicher unter Windows und auf dem Mac als Schaltfläche an. Mehr dazu unter [Cloud-Speicher sichern](Cloud-Speicher-sichern).
+
+Die Bilder dieser Seite zeigen Windows. Auf dem Mac und unter Linux sieht das Programm genauso aus; nur die Ordner heißen dort anders.
 
 ## 2. Wohin soll gesichert werden?
 

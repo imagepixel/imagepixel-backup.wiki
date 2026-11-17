@@ -1,7 +1,7 @@
 ## Fragen
 
 **Gibt es das Programm auch für Mac und Linux?**
-Ja. Für den Mac gibt es eine Beta, siehe [Installation auf dem Mac](Installation-auf-dem-Mac), für Ubuntu und CachyOS ein Paket, siehe [Installation unter Linux](Installation-unter-Linux).
+Ja. Für den Mac gibt es das Programm ab macOS 12, siehe [Installation auf dem Mac](Installation-auf-dem-Mac), für Ubuntu und CachyOS ein Paket, siehe [Installation unter Linux](Installation-unter-Linux).
 
 **Muss der Rechner eingeschaltet sein?**
 Ja. Gesichert wird nur, wenn der Rechner läuft und das Programm im Infobereich neben der Uhr aktiv ist, auf dem Mac in der Menüleiste. Eine verpasste Sicherung wird nachgeholt, sobald das Programm wieder läuft.

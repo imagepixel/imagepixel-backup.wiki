@@ -1,4 +1,4 @@
-Diese Seite beschreibt die Installation unter Windows. Für die anderen Systeme gibt es eigene Seiten: [Installation auf dem Mac](Installation-auf-dem-Mac) (Beta) und [Installation unter Linux](Installation-unter-Linux).
+Diese Seite beschreibt die Installation unter Windows. Für die anderen Systeme gibt es eigene Seiten: [Installation auf dem Mac](Installation-auf-dem-Mac) und [Installation unter Linux](Installation-unter-Linux).
 
 ## Voraussetzungen
 

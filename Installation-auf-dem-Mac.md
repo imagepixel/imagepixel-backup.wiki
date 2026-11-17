@@ -1,10 +1,8 @@
-> **Die Mac-Version ist eine Beta.** Sie wurde bisher nur automatisch geprüft und noch von niemandem im Alltag benutzt. Prüfen Sie nach dem ersten Backup, ob sich Ihre Daten wiederherstellen lassen, und verlassen Sie sich vorerst nicht allein auf dieses Backup. Das Programm zeigt „(Beta)“ im Titel seines Fensters und auf der Seite **Info**.
-
-![Startbildschirm auf dem Mac, im Titel des Fensters steht „Imagepixel Backup (Beta)“](images/mac-start.png)
+![Startbildschirm von Imagepixel Backup auf dem Mac](images/mac-start.png)
 
 ## Voraussetzungen
 
-- Ein Mac mit macOS 14 oder neuer
+- Ein Mac mit macOS 12 oder neuer, mit Apple-Chip oder Intel-Prozessor
 - Für den Sicherungsspeicher von Imagepixel: die Zugangsdaten, die Sie von Imagepixel erhalten haben, und eine Internetverbindung
 - Für die Sicherung auf eine USB-Festplatte: die angeschlossene Festplatte
 
@@ -14,8 +12,8 @@ Auf der [Download-Seite](https://github.com/imagepixel/imagepixel-backup/release
 
 | Ihr Mac | Datei |
 |---|---|
-| mit Apple-Chip (M1 und neuer) | `ImagepixelBackup-Mac-Beta-Apple-Chip.dmg` |
-| mit Intel-Prozessor | `ImagepixelBackup-Mac-Beta-Intel.dmg` |
+| mit Apple-Chip (M1 und neuer) | `ImagepixelBackup-Mac-Apple-Chip.dmg` |
+| mit Intel-Prozessor | `ImagepixelBackup-Mac-Intel.dmg` |
 
 Welchen Chip Ihr Mac hat, steht im Apple-Menü unter **Über diesen Mac**.
 
@@ -23,15 +21,17 @@ Welchen Chip Ihr Mac hat, steht im Apple-Menü unter **Über diesen Mac**.
 
 1. Öffnen Sie die heruntergeladene Datei.
 2. Ziehen Sie **Imagepixel Backup** auf das Symbol **Applications** daneben. Das Programm liegt damit im Ordner „Programme“.
-3. Werfen Sie das Laufwerk „Imagepixel Backup Beta“ im Finder wieder aus.
+3. Werfen Sie das Laufwerk „Imagepixel Backup“ im Finder wieder aus.
 
 ## Das erste Öffnen
 
 Das Programm ist noch nicht signiert. macOS öffnet es deshalb beim ersten Mal nur mit Ihrer Zustimmung:
 
-1. Öffnen Sie **Imagepixel Backup** im Ordner „Programme“. macOS meldet, dass es das Programm nicht überprüfen konnte. Schließen Sie die Meldung.
-2. Öffnen Sie die **Systemeinstellungen** und wählen Sie **Datenschutz & Sicherheit**.
-3. Weiter unten steht ein Hinweis zu „Imagepixel Backup“. Klicken Sie dort auf **Dennoch öffnen** und bestätigen Sie.
+1. Öffnen Sie **Imagepixel Backup** im Ordner „Programme“. macOS meldet, dass es das Programm nicht öffnen kann, weil es darin nicht nach Schadsoftware suchen konnte. Schließen Sie die Meldung mit **OK**.
+2. Öffnen Sie die **Systemeinstellungen**:
+   - ab macOS 13: **Datenschutz & Sicherheit**
+   - unter macOS 12: **Sicherheit & Datenschutz**, dort der Reiter **Allgemein**
+3. Dort steht ein Hinweis, dass das Öffnen von „Imagepixel Backup“ blockiert wurde. Klicken Sie daneben auf **Dennoch öffnen** und bestätigen Sie.
 
 Das ist nur einmal nötig. Der genaue Wortlaut der Meldungen hängt von Ihrer Version von macOS ab.
 
@@ -48,7 +48,9 @@ Beim ersten Start fragt das Programm, was Sie tun möchten:
 
 ## Zugriff auf Ihre Ordner erlauben
 
-macOS fragt, ob Imagepixel Backup auf Ordner wie „Dokumente“, „Schreibtisch“ oder „Downloads“ zugreifen darf. Erlauben Sie das. Ohne diese Erlaubnis kann das Programm die Dateien nicht lesen und meldet sie als nicht lesbar.
+Bei der ersten Sicherung eines Ordners in „Dokumente“, auf dem „Schreibtisch“ oder in „Downloads“ fragt macOS, ob Imagepixel Backup auf die Dateien dort zugreifen darf. Bestätigen Sie mit **OK**. Solange die Frage offen ist, wartet die Sicherung und zeigt „Sicherung wird vorbereitet …“.
+
+Ohne diese Erlaubnis kann das Programm die Dateien nicht lesen. Sie können sie nachträglich in den Systemeinstellungen unter **Datenschutz & Sicherheit** (macOS 12: **Sicherheit & Datenschutz**, Reiter **Datenschutz**) bei **Dateien und Ordner** erteilen.
 
 ## Automatisch starten
 

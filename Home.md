@@ -1,6 +1,6 @@
 Imagepixel Backup sichert die Ordner Ihres Rechners verschlüsselt in den Sicherungsspeicher von Imagepixel oder auf eine USB-Festplatte. Die Daten werden auf Ihrem Rechner verschlüsselt, bevor sie ihn verlassen.
 
-Das Programm gibt es für Windows, für Linux (Ubuntu und CachyOS) und als Beta für den Mac.
+Das Programm gibt es für Windows, für den Mac und für Linux (Ubuntu und CachyOS).
 
 Diese Anleitung führt Sie durch die wichtigsten Aufgaben.
 
@@ -11,7 +11,7 @@ Diese Anleitung führt Sie durch die wichtigsten Aufgaben.
 | Ich möchte … | Seite |
 |---|---|
 | das Programm unter Windows installieren und starten | [Erste Schritte](Erste-Schritte) |
-| das Programm auf dem Mac installieren (Beta) | [Installation auf dem Mac](Installation-auf-dem-Mac) |
+| das Programm auf dem Mac installieren | [Installation auf dem Mac](Installation-auf-dem-Mac) |
 | das Programm unter Linux installieren | [Installation unter Linux](Installation-unter-Linux) |
 | Ordner sichern | [Backup einrichten](Backup-einrichten) |
 | wissen, was es mit dem Passwort auf sich hat | [Ihr Verschlüsselungs-Passwort](Ihr-Verschlüsselungs-Passwort) |

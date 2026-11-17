@@ -41,7 +41,9 @@ Meldet macOS stattdessen, das Programm sei beschädigt, öffnen Sie das Programm
 xattr -dr com.apple.quarantine "/Applications/Imagepixel Backup.app"
 ```
 
-Beim ersten Start fragt das Programm, was Sie tun möchten:
+Beim allerersten Start zeigt das Programm die [Hinweise zur Nutzung und Haftung](https://github.com/imagepixel/imagepixel-backup/blob/main/NUTZUNGSHINWEISE.md) in Kurzform. Setzen Sie den Haken und klicken Sie auf **Weiter**. Das ist nur einmal nötig.
+
+Danach fragt das Programm, was Sie tun möchten:
 
 - **Daten sichern:** weiter mit [Backup einrichten](Backup-einrichten)
 - **Daten wiederherstellen:** weiter mit [Daten wiederherstellen](Daten-wiederherstellen)

@@ -18,7 +18,13 @@ Das Installationsprogramm bringt alles mit, was das Programm braucht. Dazu gehö
 
 ## Starten
 
-Sie finden **Imagepixel Backup** im Startmenü. Beim ersten Start fragt das Programm, was Sie tun möchten:
+Sie finden **Imagepixel Backup** im Startmenü.
+
+Beim allerersten Start zeigt das Programm die [Hinweise zur Nutzung und Haftung](https://github.com/imagepixel/imagepixel-backup/blob/main/NUTZUNGSHINWEISE.md) in Kurzform. Setzen Sie den Haken und klicken Sie auf **Weiter**. Das ist nur einmal nötig.
+
+![Seite „Bevor es losgeht“ mit den Nutzungshinweisen in Kurzform](images/nutzungshinweise.png)
+
+Danach fragt das Programm, was Sie tun möchten:
 
 - **Daten sichern:** weiter mit [Backup einrichten](Backup-einrichten)
 - **Daten wiederherstellen:** weiter mit [Daten wiederherstellen](Daten-wiederherstellen)

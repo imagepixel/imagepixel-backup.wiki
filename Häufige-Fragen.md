@@ -22,7 +22,7 @@ Das Programm vergisst den bisherigen Speicher und zeigt wieder den Startbildschi
 Ja. Jeder Rechner braucht eigene Zugangsdaten von Imagepixel.
 
 **Was gilt für Gewährleistung und Haftung?**
-Imagepixel Backup ist kostenlose, quelloffene Software und wird ohne Gewährleistung bereitgestellt. Die [Hinweise zur Nutzung und Haftung](https://github.com/imagepixel/imagepixel-backup/blob/main/NUTZUNGSHINWEISE.md) bestätigen Sie einmal beim ersten Start; im Programm finden Sie sie später unter **Info**. Für gebuchten Speicher gelten Ihr Vertrag mit Imagepixel und die AGB.
+Imagepixel Backup ist kostenlose, quelloffene Software und wird ohne Gewährleistung bereitgestellt; Sie nutzen das Programm auf eigene Gefahr. Imagepixel haftet nur in den Fällen, in denen das Gesetz es zwingend vorschreibt. Die [Hinweise zur Nutzung und Haftung](https://github.com/imagepixel/imagepixel-backup/blob/main/NUTZUNGSHINWEISE.md) bestätigen Sie einmal beim ersten Start; im Programm finden Sie sie später unter **Info**. Für gebuchten Speicher gelten Ihr Vertrag mit Imagepixel und die AGB.
 
 **Wo finde ich die Lizenz und die enthaltenen Bestandteile?**
 Im Programm unter **Info**. Imagepixel Backup ist quelloffen; es baut auf dem Backup-Programm restic auf.

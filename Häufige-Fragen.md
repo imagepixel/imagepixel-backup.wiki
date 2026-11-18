@@ -21,11 +21,11 @@ Jede Sicherung ist ein eigener Stand. Das Programm löscht keine älteren Ständ
 **Kann Imagepixel meine Daten lesen?**
 Nein. Die Daten werden auf Ihrem Rechner mit Ihrem Passwort verschlüsselt. Imagepixel hat dieses Passwort nicht, siehe [Ihr Verschlüsselungs-Passwort](Ihr-Verschlüsselungs-Passwort).
 
-**Was passiert bei „Speicher wechseln“?**
-Es öffnet sich die Einrichtung. Solange Sie dort keinen anderen Speicher einrichten, ändert sich nichts: Der bisherige Speicher bleibt verbunden, Ihre Sicherungen laufen weiter, und über **Zurück zur Übersicht** kommen Sie zurück. Erst wenn Sie einen anderen Speicher verbunden haben, sichert das Programm dorthin. Das Backup im bisherigen Speicher wird dabei nicht gelöscht.
+**Was passiert bei „Ziel ändern“?**
+Es öffnet sich die Einrichtung. Solange Sie dort kein anderes Ziel einrichten, ändert sich nichts: Der bisherige Speicher bleibt verbunden, Ihre Sicherungen laufen weiter, und über **Zurück zur Übersicht** kommen Sie zurück. Erst wenn Sie einen anderen Speicher oder einen anderen Ordner im Speicher verbunden haben, sichert das Programm dorthin. Das Backup am bisherigen Ort wird dabei weder gelöscht noch verschoben. Bis Version 0.1.5 hieß die Schaltfläche „Speicher wechseln“. Mehr dazu unter [Backup einrichten](Backup-einrichten).
 
 **Kann ich mehrere Rechner sichern?**
-Ja. Jeder Rechner braucht eigene Zugangsdaten von Imagepixel.
+Ja. Mehrere Rechner können in denselben Sicherungsspeicher sichern, wenn jeder dort seinen eigenen Ordner hat: Tragen Sie bei der Einrichtung unter **Ordner im Speicher** für jeden Rechner einen anderen Namen ein, zum Beispiel `Notebook` und `Büro-PC`. Die Rechner teilen sich die gebuchte Größe. Die Zugangsdaten für jeden Rechner bekommen Sie von Imagepixel.
 
 **Was gilt für Gewährleistung und Haftung?**
 Imagepixel Backup ist kostenlose, quelloffene Software und wird ohne Gewährleistung bereitgestellt; Sie nutzen das Programm auf eigene Gefahr. Imagepixel haftet nur in den Fällen, in denen das Gesetz es zwingend vorschreibt. Die [Hinweise zur Nutzung und Haftung](https://github.com/imagepixel/imagepixel-backup/blob/main/NUTZUNGSHINWEISE.md) bestätigen Sie einmal beim ersten Start; im Programm finden Sie sie später unter **Info**. Für gebuchten Speicher gelten Ihr Vertrag mit Imagepixel und die AGB.
@@ -38,7 +38,9 @@ Im Programm unter **Info**. Imagepixel Backup ist quelloffen; es baut auf dem Ba
 | Meldung | Was sie bedeutet | Was Sie tun können |
 |---|---|---|
 | Das Verschlüsselungs-Passwort passt nicht zu diesem Backup. | Das eingegebene Passwort ist nicht das, mit dem das Backup angelegt wurde. | Prüfen Sie die Eingabe mit **Passwort anzeigen**. Achten Sie auf Groß- und Kleinschreibung. |
-| An diesem Ort wurde kein Backup gefunden. | Am angegebenen Ort liegt kein Backup. | Prüfen Sie Zugangsdaten oder Ordner. Möchten Sie neu beginnen, wählen Sie **Daten sichern**. |
+| An diesem Ort wurde kein Backup gefunden. | Am angegebenen Ort liegt kein Backup. | Prüfen Sie Zugangsdaten und Ordner, bei Imagepixel Storage auch den Ordner im Speicher. Zeigt das Programm Backups aus Ihrem Speicher an, wählen Sie eines davon aus. Möchten Sie neu beginnen, wählen Sie **Daten sichern**. |
+| Der Ordnername darf nur Buchstaben, Ziffern … | Der Ordner im Speicher enthält ein Zeichen, das dort nicht erlaubt ist. | Verwenden Sie Buchstaben, Ziffern, Leerzeichen, Punkt, Bindestrich und Unterstrich. Unterordner trennen Sie mit einem Schrägstrich. |
+| Diesen Namen verwendet der Speicher selbst. | Der Ordner im Speicher heißt wie etwas, das der Speicher selbst anlegt, zum Beispiel `data`. | Wählen Sie einen anderen Namen. |
 | An diesem Ort liegt noch kein Backup. Bitte wiederholen Sie das Passwort … | Es wird ein neues Backup angelegt. | Geben Sie das Passwort ein zweites Mal ein. |
 | Der Zugangsschlüssel oder der geheime Schlüssel stimmt nicht. | Die Zugangsdaten zum Speicher sind falsch. | Fügen Sie den Einrichtungscode erneut ein. Hilft das nicht, wenden Sie sich an Imagepixel. |
 | Der Zugriff wurde verweigert. | Die Zugangsdaten gehören nicht zu diesem Bucket. | Fügen Sie den Einrichtungscode erneut ein oder wenden Sie sich an Imagepixel. |

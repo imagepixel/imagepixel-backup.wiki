@@ -18,6 +18,8 @@ Ihr Backup liegt im Sicherungsspeicher von Imagepixel. Die Zugangsdaten dafür b
 
 Fügen Sie den **Einrichtungscode** ein, den Sie von Imagepixel bekommen haben. Er beginnt mit `IPB1-`. Weil er Ihre Zugangsdaten enthält, zeigt das Programm ihn nach dem Einfügen als Punkte an; darunter steht „Einrichtungscode erkannt.“ Weitere Angaben brauchen Sie für die Verbindung nicht.
 
+Darunter können Sie einen **Ordner im Speicher** angeben, zum Beispiel `Notebook`. Die Angabe ist freiwillig. Sinnvoll ist sie, wenn mehrere Rechner in denselben Sicherungsspeicher sichern: Mit je einem eigenen Ordner bleiben ihre Backups getrennt. Ohne Angabe liegt das Backup direkt im Speicher. Liegen in Ihrem Speicher schon Backups, zeigt das Programm sie an; mit einem Klick führen Sie eines davon weiter.
+
 **USB-Festplatte**
 
 Ihr Backup liegt in einem Ordner Ihrer Wahl, zum Beispiel auf einer externen Festplatte oder einem Netzlaufwerk. Die Festplatte muss angeschlossen sein, wenn gesichert wird.
@@ -54,6 +56,14 @@ Unter jedem Ordner steht, wann er zuletzt gesichert wurde und wann die nächste 
 - **Geöffnete Dateien:** Dateien, die ein anderes Programm gerade gesperrt hat, werden übersprungen. Die Übersicht nennt dann die Zahl der Dateien, die nicht lesbar waren. Schließen Sie das betreffende Programm, werden sie bei der nächsten Sicherung erfasst.
 - **Ordner entfernen:** Mit **Entfernen** wird ein Ordner nicht mehr gesichert. Die bisherigen Sicherungen dieses Ordners bleiben erhalten.
 - **Weitere Ordner:** Über **Ordner hinzufügen** kommen jederzeit Ordner dazu. Ein neuer Ordner wird sofort gesichert.
+
+## Ziel ändern
+
+Über **Ziel ändern** in der Übersicht öffnen Sie die Einrichtung erneut, um in einen anderen Speicher oder in einen anderen Ordner Ihres Speichers zu sichern. Solange Sie dort nichts anderes einrichten, bleibt alles, wie es ist, und über **Zurück zur Übersicht** kommen Sie zurück.
+
+Für einen anderen Ordner im selben Speicher brauchen Sie den Einrichtungscode nicht noch einmal: Lassen Sie das Feld leer, tragen Sie den Ordner ein und geben Sie Ihr Verschlüsselungs-Passwort ein. Ein Ordner, in dem noch kein Backup liegt, beginnt als neues, leeres Backup; dafür geben Sie das Passwort zweimal ein.
+
+Das bisherige Backup wird dabei nicht verschoben. Es bleibt erhalten, belegt weiter Speicher und lässt sich wieder öffnen, indem Sie zu seinem Ordner zurückwechseln. Ihre gesicherten Ordner kommen mit ihren Zeitplänen und Ausnahmen mit und werden am neuen Ort sofort gesichert.
 
 ## Während einer Sicherung
 

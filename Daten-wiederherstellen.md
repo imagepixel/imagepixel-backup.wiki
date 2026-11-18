@@ -4,7 +4,7 @@ Sie können einen ganzen Ordner aus einem früheren Stand zurückholen oder einz
 
 1. Installieren Sie Imagepixel Backup, siehe [Erste Schritte](Erste-Schritte).
 2. Wählen Sie auf dem Startbildschirm **Daten wiederherstellen**.
-3. **Wo liegt Ihr Backup?** Wählen Sie Imagepixel Storage oder USB-Festplatte und geben Sie die Zugangsdaten beziehungsweise den Ordner an.
+3. **Wo liegt Ihr Backup?** Wählen Sie Imagepixel Storage oder USB-Festplatte und geben Sie die Zugangsdaten beziehungsweise den Ordner an. Bei Imagepixel Storage zeigt das Programm nach dem Einfügen des Einrichtungscodes, welche Backups in Ihrem Speicher liegen. Haben Sie beim Einrichten einen Ordner im Speicher angegeben, wählen Sie dieses Backup mit einem Klick aus oder tragen Sie den Ordner ein.
 4. **Ihr Verschlüsselungs-Passwort:** Geben Sie das Passwort ein, das Sie beim Einrichten des Backups festgelegt haben.
 5. Klicken Sie auf **Backup öffnen**.
 

@@ -30,7 +30,7 @@ Wählen Sie am besten einen leeren Zielordner. Liegen dort schon Dateien mit gle
 
 Brauchen Sie nur einzelne Dateien, öffnen Sie das Backup unter Windows und Linux als Laufwerk:
 
-1. Klicken Sie auf **Als Laufwerk öffnen**, in der Liste der Stände oder in der Übersicht.
+1. Klicken Sie auf **Als Laufwerk öffnen**, in der Liste der Stände oder in der Übersicht. Unter Windows schlägt das Programm in der Übersicht bei **Verbinden als Laufwerk** einen freien Laufwerksbuchstaben vor; Sie können dort einen anderen freien wählen.
 2. Der Explorer öffnet ein neues Laufwerk, unter Linux öffnet der Dateimanager einen Ordner. Jeder Ordner darin ist ein gesicherter Stand, benannt nach Datum und Uhrzeit, zum Beispiel `2026-11-14_17-42-28`. Unter Linux führt zusätzlich `latest` zum neuesten Stand.
 3. Öffnen Sie den gewünschten Stand und kopieren Sie die Dateien an einen Ort Ihrer Wahl.
 4. Klicken Sie in der Übersicht auf **Trennen**, wenn Sie fertig sind.

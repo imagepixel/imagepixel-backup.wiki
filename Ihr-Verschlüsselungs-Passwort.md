@@ -4,7 +4,7 @@ Ihr Backup wird mit einem Passwort verschlüsselt, das Sie selbst festlegen. Die
 
 | Angabe | Woher | Wofür |
 |---|---|---|
-| Einrichtungscode oder Bucket-Name, Zugangsschlüssel und Geheimer Schlüssel | von Imagepixel | öffnet den Zugang zu Ihrem Sicherungsspeicher |
+| Einrichtungscode | von Imagepixel | öffnet den Zugang zu Ihrem Sicherungsspeicher |
 | Verschlüsselungs-Passwort | von Ihnen | verschlüsselt Ihre Daten |
 
 Die Zugangsdaten von Imagepixel allein reichen nicht, um Ihre Daten zu lesen. Im Speicher liegen nur verschlüsselte Daten.

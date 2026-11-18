@@ -7,7 +7,13 @@ Ja. Für den Mac gibt es das Programm ab macOS 12, siehe [Installation auf dem M
 Ja. Gesichert wird nur, wenn der Rechner läuft und das Programm im Infobereich neben der Uhr aktiv ist, auf dem Mac in der Menüleiste. Eine verpasste Sicherung wird nachgeholt, sobald das Programm wieder läuft.
 
 **Kann ich weiterarbeiten, während gesichert wird?**
-Ja. Die Sicherung läuft im Hintergrund. Über **Abbrechen** können Sie eine laufende Sicherung anhalten; die nächste Sicherung holt den Rest nach.
+Ja. Die Sicherung läuft im Hintergrund. Über **Pausieren** halten Sie eine laufende Sicherung an, bis Sie auf **Fortsetzen** klicken. **Abbrechen** beendet nur den laufenden Durchgang; die nächste Sicherung holt den Rest nach.
+
+**Läuft die Sicherung weiter, wenn ich das Fenster schließe?**
+Ja. Das Programm bleibt im Hintergrund geöffnet und sichert weiter; beim ersten Schließen und während einer laufenden Sicherung weist es darauf hin. Nur wenn Sie es über das Symbol im Infobereich beenden, finden keine Sicherungen mehr statt. Läuft dabei gerade eine Sicherung, fragt das Programm vorher nach und setzt sie nach dem nächsten Start von selbst fort.
+
+**Kann ich Dateien oder Ordner von der Sicherung ausnehmen?**
+Ja, für jeden Ordner über **Ausnahmen …**, siehe [Backup einrichten](Backup-einrichten). Vor der ersten Sicherung schlägt das Programm von sich aus vor, was sich auslassen lässt.
 
 **Wie viele ältere Stände gibt es?**
 Jede Sicherung ist ein eigener Stand. Das Programm löscht keine älteren Stände.
@@ -16,7 +22,7 @@ Jede Sicherung ist ein eigener Stand. Das Programm löscht keine älteren Ständ
 Nein. Die Daten werden auf Ihrem Rechner mit Ihrem Passwort verschlüsselt. Imagepixel hat dieses Passwort nicht, siehe [Ihr Verschlüsselungs-Passwort](Ihr-Verschlüsselungs-Passwort).
 
 **Was passiert bei „Speicher wechseln“?**
-Das Programm vergisst den bisherigen Speicher und zeigt wieder den Startbildschirm. Ihr Backup wird dabei nicht gelöscht. Sie können sich später mit denselben Angaben und Ihrem Passwort wieder verbinden.
+Es öffnet sich die Einrichtung. Solange Sie dort keinen anderen Speicher einrichten, ändert sich nichts: Der bisherige Speicher bleibt verbunden, Ihre Sicherungen laufen weiter, und über **Zurück zur Übersicht** kommen Sie zurück. Erst wenn Sie einen anderen Speicher verbunden haben, sichert das Programm dorthin. Das Backup im bisherigen Speicher wird dabei nicht gelöscht.
 
 **Kann ich mehrere Rechner sichern?**
 Ja. Jeder Rechner braucht eigene Zugangsdaten von Imagepixel.
@@ -34,8 +40,9 @@ Im Programm unter **Info**. Imagepixel Backup ist quelloffen; es baut auf dem Ba
 | Das Verschlüsselungs-Passwort passt nicht zu diesem Backup. | Das eingegebene Passwort ist nicht das, mit dem das Backup angelegt wurde. | Prüfen Sie die Eingabe mit **Passwort anzeigen**. Achten Sie auf Groß- und Kleinschreibung. |
 | An diesem Ort wurde kein Backup gefunden. | Am angegebenen Ort liegt kein Backup. | Prüfen Sie Zugangsdaten oder Ordner. Möchten Sie neu beginnen, wählen Sie **Daten sichern**. |
 | An diesem Ort liegt noch kein Backup. Bitte wiederholen Sie das Passwort … | Es wird ein neues Backup angelegt. | Geben Sie das Passwort ein zweites Mal ein. |
-| Der Zugangsschlüssel oder der geheime Schlüssel stimmt nicht. | Die Zugangsdaten zum Speicher sind falsch. | Fügen Sie den Einrichtungscode erneut ein oder prüfen Sie die drei Angaben. |
-| Der Zugriff wurde verweigert. | Die Zugangsdaten gehören nicht zu diesem Bucket. | Prüfen Sie Bucket-Name und Zugangsschlüssel. |
+| Der Zugangsschlüssel oder der geheime Schlüssel stimmt nicht. | Die Zugangsdaten zum Speicher sind falsch. | Fügen Sie den Einrichtungscode erneut ein. Hilft das nicht, wenden Sie sich an Imagepixel. |
+| Der Zugriff wurde verweigert. | Die Zugangsdaten gehören nicht zu diesem Bucket. | Fügen Sie den Einrichtungscode erneut ein oder wenden Sie sich an Imagepixel. |
+| Das ist kein gültiger Einrichtungscode. | Der eingefügte Text ist kein Einrichtungscode oder er ist unvollständig. | Fügen Sie den Code vollständig ein, so wie Sie ihn von Imagepixel bekommen haben. |
 | Der Speicher ist nicht erreichbar. | Es besteht keine Verbindung zum Sicherungsspeicher. | Prüfen Sie Ihre Internetverbindung. Die nächste Sicherung läuft von selbst. |
 | Der Ordner wurde nicht gefunden. | Der Ordner oder die Festplatte ist nicht erreichbar. | Schließen Sie die USB-Festplatte an. |
 | … liegen ineinander. | Das Backup soll in einem Ordner liegen, der selbst gesichert wird. | Wählen Sie für das Backup oder für den gesicherten Ordner einen anderen Ort. |

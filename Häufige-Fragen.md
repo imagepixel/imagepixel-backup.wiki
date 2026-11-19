@@ -21,8 +21,8 @@ Jede Sicherung ist ein eigener Stand. Das Programm löscht keine älteren Ständ
 **Kann Imagepixel meine Daten lesen?**
 Nein. Die Daten werden auf Ihrem Rechner mit Ihrem Passwort verschlüsselt. Imagepixel hat dieses Passwort nicht, siehe [Ihr Verschlüsselungs-Passwort](Ihr-Verschlüsselungs-Passwort).
 
-**Was passiert bei „Speicher wechseln“?**
-Es öffnet sich die Einrichtung. Solange Sie dort keinen anderen Speicher einrichten, ändert sich nichts: Der bisherige Speicher bleibt verbunden, Ihre Sicherungen laufen weiter, und über **Zurück zur Übersicht** kommen Sie zurück. Erst wenn Sie einen anderen Speicher verbunden haben, sichert das Programm dorthin. Das Backup im bisherigen Speicher wird dabei nicht gelöscht. In Version 0.1.6 hieß die Schaltfläche „Ziel ändern“.
+**Ich habe von Imagepixel einen neuen Einrichtungscode bekommen. Wo gebe ich ihn ein?**
+Unter **Info** bei **Einrichtungscode oder Speicher ändern**. Gehört der Code zu Ihrem bisherigen Speicher, werden nur die Zugangsdaten erneuert; Ihre Ordner und Sicherungen bleiben, wie sie sind. Mehr dazu unter [Backup einrichten](Backup-einrichten#einrichtungscode-oder-speicher-ändern). Bis Version 0.1.7 stand dafür oben in der Übersicht der Knopf „Speicher wechseln“, in Version 0.1.6 hieß er „Ziel ändern“.
 
 **Kann ich das Ziel eines Ordners ändern?**
 Ja, über **Ziel …** bei dem Ordner. Das Programm fragt dabei, ob die bisherigen Sicherungen des Ordners am alten Ziel bleiben oder nach einigen Tagen gelöscht werden sollen. Mehr dazu unter [Backup einrichten](Backup-einrichten#das-ziel-eines-ordners-ändern).
@@ -52,6 +52,7 @@ Im Programm unter **Info**. Imagepixel Backup ist quelloffen; es baut auf dem Ba
 | Der Zugangsschlüssel oder der geheime Schlüssel stimmt nicht. | Die Zugangsdaten zum Speicher sind falsch. | Fügen Sie den Einrichtungscode erneut ein. Hilft das nicht, wenden Sie sich an Imagepixel. |
 | Der Zugriff wurde verweigert. | Die Zugangsdaten gehören nicht zu diesem Bucket. | Fügen Sie den Einrichtungscode erneut ein oder wenden Sie sich an Imagepixel. |
 | Das ist kein gültiger Einrichtungscode. | Der eingefügte Text ist kein Einrichtungscode oder er ist unvollständig. | Fügen Sie den Code vollständig ein, so wie Sie ihn von Imagepixel bekommen haben. |
+| Der Speicher lehnt die Zugangsdaten ab, deshalb schlagen die Sicherungen fehl. | Die Zugangsdaten sind nicht mehr gültig, zum Beispiel nach einem Tausch durch Imagepixel. | Klicken Sie auf **Einrichtungscode oder Speicher ändern** und geben Sie den neuen Code ein, den Sie von Imagepixel bekommen haben. |
 | Der Speicher ist nicht erreichbar. | Es besteht keine Verbindung zum Sicherungsspeicher. | Prüfen Sie Ihre Internetverbindung. Die nächste Sicherung läuft von selbst. |
 | Der Ordner wurde nicht gefunden. | Der Ordner oder die Festplatte ist nicht erreichbar. | Schließen Sie die USB-Festplatte an. |
 | … liegen ineinander. | Das Backup soll in einem Ordner liegen, der selbst gesichert wird. | Wählen Sie für das Backup oder für den gesicherten Ordner einen anderen Ort. |

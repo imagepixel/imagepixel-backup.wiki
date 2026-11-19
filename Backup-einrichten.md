@@ -71,9 +71,18 @@ Die bisherigen Sicherungen werden nicht verschoben. Bis zum Löschen können Sie
 
 In einem Speicher mit Objektsperre wird der Platz gelöschter Sicherungen erst frei, wenn die Sperre abgelaufen ist.
 
-## Speicher wechseln
+## Einrichtungscode oder Speicher ändern
 
-Über **Speicher wechseln** oben in der Übersicht öffnen Sie die Einrichtung erneut, um in einen ganz anderen Speicher zu sichern, zum Beispiel mit einem neuen Einrichtungscode oder auf eine USB-Festplatte. Solange Sie dort nichts anderes einrichten, bleibt alles, wie es ist, und über **Zurück zur Übersicht** kommen Sie zurück. Das Backup im bisherigen Speicher wird dabei nicht gelöscht.
+Das brauchen Sie nur, wenn Sie von Imagepixel einen neuen Einrichtungscode bekommen haben, zum Beispiel nach einem Tausch der Zugangsdaten, oder wenn Ihre Sicherungen künftig an einem ganz anderen Ort liegen sollen, etwa auf einer USB-Festplatte. Sie finden es unter **Info**. Lehnt der Speicher Ihre Zugangsdaten ab, zeigt die Übersicht von selbst einen Hinweis mit demselben Knopf.
+
+Solange Sie auf dieser Seite nichts speichern, bleibt alles, wie es ist; über **Zurück zur Übersicht** kommen Sie zurück. Ihre bisherigen Ordner stehen in Schritt 1 und behalten ihre Einstellungen. Was Sie dort entfernen, wird nach dem Speichern nicht mehr gesichert; seine bisherigen Sicherungen bleiben erhalten.
+
+Bevor Sie speichern, sagt die Seite, was geschieht:
+
+- **Derselbe Speicher:** Gehört der neue Code zu Ihrem bisherigen Speicher, werden nur die Zugangsdaten erneuert. Ihre Ordner, ihre Ziele und alle Sicherungen bleiben, wie sie sind.
+- **Ein anderer Speicher:** Ihre Ordner ziehen mit ihren Einstellungen um und werden dort von vorn gesichert. Die bisherigen Sicherungen bleiben im alten Speicher und werden nicht gelöscht; geplantes Löschen alter Sicherungen entfällt.
+
+Ihr Verschlüsselungs-Passwort geben Sie dabei erneut ein.
 
 ## Während einer Sicherung
 

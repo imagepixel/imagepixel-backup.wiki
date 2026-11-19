@@ -18,7 +18,7 @@ Ihr Backup liegt im Sicherungsspeicher von Imagepixel. Die Zugangsdaten dafür b
 
 Fügen Sie den **Einrichtungscode** ein, den Sie von Imagepixel bekommen haben. Er beginnt mit `IPB1-`. Weil er Ihre Zugangsdaten enthält, zeigt das Programm ihn nach dem Einfügen als Punkte an; darunter steht „Einrichtungscode erkannt.“ Weitere Angaben brauchen Sie für die Verbindung nicht.
 
-Darunter können Sie einen **Ordner im Speicher** angeben, zum Beispiel `Notebook`. Die Angabe ist freiwillig. Sinnvoll ist sie, wenn mehrere Rechner in denselben Sicherungsspeicher sichern: Mit je einem eigenen Ordner bleiben ihre Backups getrennt. Ohne Angabe liegt das Backup direkt im Speicher. Liegen in Ihrem Speicher schon Backups, zeigt das Programm sie an; mit einem Klick führen Sie eines davon weiter.
+Darunter können Sie einen **Ordner im Speicher** angeben, zum Beispiel `Notebook`. Die Angabe ist freiwillig. Sinnvoll ist sie, wenn mehrere Rechner in denselben Sicherungsspeicher sichern: Mit je einem eigenen Ordner bleiben ihre Backups getrennt. Ohne Angabe liegt das Backup direkt im Speicher. Liegen in Ihrem Speicher schon Backups, zeigt das Programm sie an; mit einem Klick führen Sie eines davon weiter. Später können Sie das Ziel für jeden Ordner einzeln ändern, siehe [unten](#das-ziel-eines-ordners-ändern).
 
 **USB-Festplatte**
 
@@ -48,7 +48,7 @@ Für jeden Ordner legen Sie fest, wann gesichert wird:
 | Täglich um … | Der Ordner wird einmal am Tag zur gewählten Uhrzeit gesichert. War der Rechner zu dieser Zeit aus, wird die Sicherung nachgeholt. |
 | Nur wenn ich es starte | Gesichert wird nur, wenn Sie auf **Jetzt sichern** klicken. |
 
-Unter jedem Ordner steht, wann er zuletzt gesichert wurde und wann die nächste Sicherung ansteht.
+Unter jedem Ordner steht, wohin er gesichert wird, wann er zuletzt gesichert wurde und wann die nächste Sicherung ansteht.
 
 ## Gut zu wissen
 
@@ -57,13 +57,23 @@ Unter jedem Ordner steht, wann er zuletzt gesichert wurde und wann die nächste 
 - **Ordner entfernen:** Mit **Entfernen** wird ein Ordner nicht mehr gesichert. Die bisherigen Sicherungen dieses Ordners bleiben erhalten.
 - **Weitere Ordner:** Über **Ordner hinzufügen** kommen jederzeit Ordner dazu. Ein neuer Ordner wird sofort gesichert.
 
-## Ziel ändern
+## Das Ziel eines Ordners ändern
 
-Über **Ziel ändern** in der Übersicht öffnen Sie die Einrichtung erneut, um in einen anderen Speicher oder in einen anderen Ordner Ihres Speichers zu sichern. Solange Sie dort nichts anderes einrichten, bleibt alles, wie es ist, und über **Zurück zur Übersicht** kommen Sie zurück.
+Jeder gesicherte Ordner hat sein eigenes Ziel im Sicherungsspeicher. Über **Ziel …** bei einem Ordner in der Übersicht legen Sie fest, in welchem Ordner Ihres Speichers seine Sicherungen liegen.
 
-Für einen anderen Ordner im selben Speicher brauchen Sie den Einrichtungscode nicht noch einmal: Lassen Sie das Feld leer, tragen Sie den Ordner ein und geben Sie Ihr Verschlüsselungs-Passwort ein. Ein Ordner, in dem noch kein Backup liegt, beginnt als neues, leeres Backup; dafür geben Sie das Passwort zweimal ein.
+![Ziel eines Ordners mit der Frage nach den bisherigen Sicherungen](images/ziel.png)
 
-Das bisherige Backup wird dabei nicht verschoben. Es bleibt erhalten, belegt weiter Speicher und lässt sich wieder öffnen, indem Sie zu seinem Ordner zurückwechseln. Ihre gesicherten Ordner kommen mit ihren Zeitplänen und Ausnahmen mit und werden am neuen Ort sofort gesichert.
+- Tippen Sie einen Namen ein, zum Beispiel `Notebook`, oder wählen Sie eines der Ziele, die schon in Ihrem Speicher liegen. Ein neues Ziel legt das Programm mit Ihrem Verschlüsselungs-Passwort an.
+- Wenn sich das Ziel ändert, fragt das Programm, was mit den bisherigen Sicherungen dieses Ordners am alten Ziel passieren soll: **Behalten** oder **Löschen nach** 7, 30 oder 90 Tagen. Eine Antwort ist nicht vorausgewählt.
+- Mit **Speichern** wird der Ordner ab sofort am neuen Ziel gesichert. Seine Zeitpläne und Ausnahmen bleiben.
+
+Die bisherigen Sicherungen werden nicht verschoben. Bis zum Löschen können Sie sie weiter wiederherstellen, und sie belegen weiter Speicher. Ein geplantes Löschen steht unter dem Ordner; mit **Doch behalten** heben Sie es auf. Gelöscht wird, wenn das Programm nach Ablauf der Frist läuft, und nur die Sicherungen dieses einen Ordners. Wechseln Sie vorher zum alten Ziel zurück, bleibt dort alles erhalten.
+
+In einem Speicher mit Objektsperre wird der Platz gelöschter Sicherungen erst frei, wenn die Sperre abgelaufen ist.
+
+## Speicher wechseln
+
+Über **Speicher wechseln** oben in der Übersicht öffnen Sie die Einrichtung erneut, um in einen ganz anderen Speicher zu sichern, zum Beispiel mit einem neuen Einrichtungscode oder auf eine USB-Festplatte. Solange Sie dort nichts anderes einrichten, bleibt alles, wie es ist, und über **Zurück zur Übersicht** kommen Sie zurück. Das Backup im bisherigen Speicher wird dabei nicht gelöscht.
 
 ## Während einer Sicherung
 

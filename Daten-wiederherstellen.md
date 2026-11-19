@@ -18,7 +18,7 @@ Auf einem Rechner, auf dem das Programm schon eingerichtet ist, klicken Sie in d
 
 ![Liste der gesicherten Stände mit Datum, Ordner und Größe](images/wiederherstellen.png)
 
-1. Wählen Sie in der Liste den Stand aus, den Sie zurückholen möchten. Jede Zeile nennt Datum, Ordner und Größe.
+1. Wählen Sie in der Liste den Stand aus, den Sie zurückholen möchten. Jede Zeile nennt Datum, Ordner und Größe; liegen Ihre Sicherungen an mehreren Zielen, auch das Ziel.
 2. Wählen Sie unter **Wohin soll wiederhergestellt werden?** einen Zielordner.
 3. Klicken Sie auf **Wiederherstellen**.
 
@@ -39,7 +39,13 @@ Das Laufwerk ist schreibgeschützt. Sie können darin nichts ändern, umbenennen
 
 Das Laufwerk verschwindet von selbst, wenn Sie das Programm beenden.
 
+Haben Ihre Ordner verschiedene Ziele, wählen Sie in der Übersicht bei **Ziel** aus, welches das Laufwerk zeigt.
+
 Auf dem Mac gibt es das Laufwerk nicht. Stellen Sie dort den Ordner in einen leeren Zielordner wieder her und nehmen Sie die gewünschten Dateien von dort.
+
+## Verschlüsselt ansehen
+
+**Verschlüsselt öffnen** neben **Laufwerk öffnen** zeigt dieselben Sicherungen so, wie sie im Speicher liegen: verschlüsselt, mit Prüfsummen als Namen und nur zum Lesen. Das dient nur dazu, selbst nachzusehen, dass ohne Ihr Passwort nichts lesbar ist; zum Wiederherstellen nehmen Sie das normale Laufwerk oder die Liste der Stände. Bei einer USB-Festplatte öffnet sich der Ordner des Backups im Explorer. Auf dem Mac gibt es diese Ansicht nicht.
 
 ## Danach wieder sichern
 
